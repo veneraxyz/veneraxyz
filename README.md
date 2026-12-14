@@ -4,15 +4,15 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-venustar--portofolio.vercel.app-12141A?style=for-the-badge&logo=vercel&logoColor=F5EFE6)](https://venustar-portofolio.vercel.app/)
-[![X](https://img.shields.io/badge/X-%40Bintangzbf-12141A?style=for-the-badge&logo=x&logoColor=F5EFE6)](https://x.com/Bintangzbf)
-[![GitHub](https://img.shields.io/badge/GitHub-veneraxyz-12141A?style=for-the-badge&logo=github&logoColor=F5EFE6)](https://github.com/veneraxyz)
+<a href="https://venustar-portofolio.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio: venustar-portofolio.vercel.app" width="270"/></a>
+<a href="https://x.com/Bintangzbf"><img src="assets/btn-x.svg" alt="X: @Bintangzbf" width="270"/></a>
+<a href="https://github.com/veneraxyz"><img src="assets/btn-github.svg" alt="GitHub: veneraxyz" width="270"/></a>
 
 </div>
 
 I build video pipelines, local AI tooling, and open source tools for creators. Most of my work sits where design meets automation: narration that syncs itself, subtitles that land on the right frame, and voices that run on your own machine instead of a cloud bill.
 
-<img src="assets/wave.svg" alt="" width="100%"/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Featured project
 
@@ -29,7 +29,7 @@ I build video pipelines, local AI tooling, and open source tools for creators. M
 - Zero runtime dependencies, TypeScript, MIT licensed, CI on Node 20 and 22
 - [Listen to the demo](https://github.com/veneraxyz/remotion-voxcpm/blob/main/examples/storybook/demo/narration.mp3), generated locally on CPU
 
-<img src="assets/wave.svg" alt="" width="100%"/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## What I work on
 
@@ -55,11 +55,16 @@ I build video pipelines, local AI tooling, and open source tools for creators. M
 
 </div>
 
-<img src="assets/wave.svg" alt="" width="100%"/>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
 ## Contact
 
-- Portfolio: https://venustar-portofolio.vercel.app/
-- X: [@Bintangzbf](https://x.com/Bintangzbf)
+<div align="center">
+
+<a href="https://venustar-portofolio.vercel.app/"><img src="assets/btn-portfolio.svg" alt="Portfolio: venustar-portofolio.vercel.app" width="340"/></a>
+
+<a href="https://x.com/Bintangzbf"><img src="assets/btn-x.svg" alt="X: @Bintangzbf" width="340"/></a>
+
+</div>
 
 Most of the other repositories here are entries from make.fun challenges. The project above is the one I actively maintain.
