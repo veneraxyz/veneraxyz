@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Bintang Fajar, designer and builder from Indonesia" width="100%"/>
+<img src="assets/banner.svg?v=2" alt="Bintang Fajar, designer and builder from Indonesia" width="100%"/>
 
 <br/>
 
@@ -12,13 +12,13 @@
 
 I build video pipelines, local AI tooling, and open source tools for creators. Most of my work sits where design meets automation: narration that syncs itself, subtitles that land on the right frame, and voices that run on your own machine instead of a cloud bill.
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="assets/divider.svg?v=2" alt="" width="100%"/>
 
 ## Featured project
 
 <div align="center">
 
-[![remotion-voxcpm](assets/project-card.svg)](https://github.com/veneraxyz/remotion-voxcpm)
+[![remotion-voxcpm](assets/project-card.svg?v=2)](https://github.com/veneraxyz/remotion-voxcpm)
 
 </div>
 
@@ -29,7 +29,7 @@ I build video pipelines, local AI tooling, and open source tools for creators. M
 - Zero runtime dependencies, TypeScript, MIT licensed, CI on Node 20 and 22
 - [Listen to the demo](https://github.com/veneraxyz/remotion-voxcpm/blob/main/examples/storybook/demo/narration.mp3), generated locally on CPU
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="assets/divider.svg?v=2" alt="" width="100%"/>
 
 ## What I work on
 
@@ -55,7 +55,7 @@ I build video pipelines, local AI tooling, and open source tools for creators. M
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="assets/divider.svg?v=2" alt="" width="100%"/>
 
 ## Contact
 

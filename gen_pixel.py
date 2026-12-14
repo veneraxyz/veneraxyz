@@ -134,7 +134,7 @@ parts.append(f'''<g><animateTransform attributeName="transform" type="translate"
  <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.05;.28;1" dur="7s" repeatCount="indefinite"/>
  <rect x="980" y="30" width="7" height="7" fill="{IVORY}"/>
  <rect x="992" y="24" width="6" height="6" fill="{GOLD_L}" opacity=".8"/>
- <rect x="1004" y="18" width="5" height="5" fill="{GOLD}" opacity=".55"/>
+ <rect x="1004" y="18" width="5" height="5" fill="#B08D4F" opacity=".95"/>
  <rect x="1016" y="12" width="4" height="4" fill="{GOLD}" opacity=".3"/></g>''')
 
 # drifting pixel clouds
@@ -217,7 +217,7 @@ W2, H2 = 1200, 46
 p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W2} {H2}" width="{W2}" height="{H2}" shape-rendering="crispEdges">']
 # dotted pixel line with moving sparkle
 for x in range(0, W2, 18):
-    p.append(f'<rect x="{x}" y="20" width="9" height="6" fill="{GOLD}" opacity=".55"/>')
+    p.append(f'<rect x="{x}" y="20" width="9" height="6" fill="#B08D4F" opacity=".95"/>')
 for i, c in enumerate([PINK, MINT, SKY, GOLD_L, PURPLE]):
     p.append(star(120+i*240, 16, 4, c, round(1.8+i*.4,1), round(i*.5,1)))
 p.append(f'<g><animateTransform attributeName="transform" type="translate" values="0 0;{W2-40} 0;0 0" dur="14s" repeatCount="indefinite"/>'
