@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" width="800" height="270" role="img" aria-label="remotion-voxcpm, local VoxCPM2 narration pipeline for Remotion">
+  <defs>
+    <linearGradient id="cardbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161923"/>
+      <stop offset="100%" stop-color="#12141A"/>
+    </linearGradient>
+    <radialGradient id="cardglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9A96A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C9A96A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="798" height="268" rx="16" fill="url(#cardbg)" stroke="#C9A96A" stroke-opacity="0.45" stroke-width="1.6"/>
+  <ellipse cx="720" cy="30" rx="300" ry="150" fill="url(#cardglow)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <text x="40" y="52" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#C9A96A">FEATURED PROJECT</text>
+  <text x="38" y="98" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#F5EFE6">remotion-voxcpm</text>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#d8d2c4">
+    <text x="40" y="136">Local VoxCPM2 text to speech narration for Remotion.</text>
+    <text x="40" y="164">No cloud TTS, no API key. Frame accurate audio and subtitles.</text>
+    <text x="40" y="192">Indonesian presets: dewasa, remaja, anak.</text>
+  </g>
+
+  <!-- pills -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#F5EFE6" text-anchor="middle">
+    <rect x="40" y="216" width="104" height="30" rx="15" fill="none" stroke="#C9A96A" stroke-opacity="0.7"/>
+    <text x="92" y="236">TypeScript</text>
+    <rect x="156" y="216" width="64" height="30" rx="15" fill="none" stroke="#C9A96A" stroke-opacity="0.7"/>
+    <text x="188" y="236">MIT</text>
+    <rect x="232" y="216" width="118" height="30" rx="15" fill="none" stroke="#C9A96A" stroke-opacity="0.7"/>
+    <text x="291" y="236">CI Node 20, 22</text>
+    <rect x="362" y="216" width="112" height="30" rx="15" fill="none" stroke="#C9A96A" stroke-opacity="0.7"/>
+    <text x="418" y="236">Mock mode</text>
+  </g>
+
+  <!-- mini waveform, bottom right -->
+  <g fill="#C9A96A">
+    <rect x="612" y="196" width="6" height="28" rx="3" opacity="0.55"><animate attributeName="height" values="28;48;20;28" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="y" values="196;186;200;196" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/></rect>
+    <rect x="628" y="184" width="6" height="52" rx="3" opacity="0.75"><animate attributeName="height" values="52;30;64;52" dur="3s" begin="-1.3s" repeatCount="indefinite"/><animate attributeName="y" values="184;195;178;184" dur="3s" begin="-1.3s" repeatCount="indefinite"/></rect>
+    <rect x="644" y="172" width="6" height="76" rx="3" opacity="0.9"><animate attributeName="height" values="76;46;90;76" dur="2.8s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="y" values="172;187;165;172" dur="2.8s" begin="-0.9s" repeatCount="indefinite"/></rect>
+    <rect x="660" y="190" width="6" height="40" rx="3" opacity="0.65"><animate attributeName="height" values="40;68;30;40" dur="3.2s" begin="-2s" repeatCount="indefinite"/><animate attributeName="y" values="190;176;195;190" dur="3.2s" begin="-2s" repeatCount="indefinite"/></rect>
+    <rect x="676" y="178" width="6" height="64" rx="3" opacity="0.85"><animate attributeName="height" values="64;38;78;64" dur="2.9s" begin="-1.6s" repeatCount="indefinite"/><animate attributeName="y" values="178;191;171;178" dur="2.9s" begin="-1.6s" repeatCount="indefinite"/></rect>
+    <rect x="692" y="194" width="6" height="32" rx="3" opacity="0.6"><animate attributeName="height" values="32;54;24;32" dur="2.5s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="y" values="194;183;198;194" dur="2.5s" begin="-0.3s" repeatCount="indefinite"/></rect>
+    <rect x="708" y="186" width="6" height="48" rx="3" opacity="0.7"><animate attributeName="height" values="48;28;58;48" dur="3.1s" begin="-2.3s" repeatCount="indefinite"/><animate attributeName="y" values="186;196;181;186" dur="3.1s" begin="-2.3s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
