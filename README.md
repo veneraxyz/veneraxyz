@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" alt="Bintang Fajar, designer and builder from Indonesia" width="100%"/>
+<img src="assets/banner-pixel.svg" alt="Bintang Fajar, designer and builder from Indonesia" width="100%"/>
 
 <br/>
 
@@ -18,7 +18,7 @@ I build video pipelines, local AI tooling, and open source tools for creators. M
 
 <div align="center">
 
-[![remotion-voxcpm](assets/project-card.svg?v=2)](https://github.com/veneraxyz/remotion-voxcpm)
+[![remotion-voxcpm](assets/project-card-pixel.svg)](https://github.com/veneraxyz/remotion-voxcpm)
 
 </div>
 
